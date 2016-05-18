@@ -1,6 +1,6 @@
 ## AMACIMIZ VE HEDEFLERİMİZ
 
-**TRDP**, Açık Kaynaklı bir Sosyal Sorumluluk projesidir. İlk aşamada, dilimiz Türkçe'de kullanılmakta olan sözcükleri ve bunların kullanım sıklığını bir derlem (corpus) veritabanında topladık. Şu anda veritabanımızda 3 milyon 6 yüz binden fazla sözcük bulunmaktadır.
+**TRDP** (Türkçe Derlem Platformu), Açık Kaynaklı bir Sosyal Sorumluluk projesidir. İlk aşamada, dilimiz Türkçe'de kullanılmakta olan sözcükleri ve bunların kullanım sıklığını bir derlem (corpus) veritabanında topladık. Şu anda veritabanımızda 3 milyon 6 yüz binden fazla sözcük bulunmaktadır.
 
 Veritabanımızda henüz hatalı ve yabancı sözcükler de var. Önümüzdeki aşamalarda bir yandan onu daha rafine bir hale getirecek, bir yandan da yeni sözcükler eklemeye devam edeceğiz.
 
