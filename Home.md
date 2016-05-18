@@ -1,4 +1,4 @@
-## ****AMACIMIZ VE HEDEFLERİMİZ
+## AMACIMIZ VE HEDEFLERİMİZ
 
 **TRDP**, Açık Kaynaklı bir Sosyal Sorumluluk projesidir. İlk aşamada, dilimiz Türkçe'de kullanılmakta olan sözcükleri ve bunların kullanım sıklığını bir derlem (corpus) veritabanında topladık. Şu anda veritabanımızda 3 milyon 6 yüz binden fazla sözcük bulunmaktadır.
 
