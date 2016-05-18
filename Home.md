@@ -14,5 +14,7 @@ Veritabanımızdaki sözcükleri anlam, tür, kaynak, köken gibi bilgilerle de 
 
 Eğer siz de dilimizi seviyor, karınca kararınca bile olsa ona katkıda bulunmak istiyorsanız, projemize buyrun!
 
-**Ahmet Aksoy**
+**Ahmet Aksoy**<br />
 **TRDP Proje Yöneticisi**
+
+
